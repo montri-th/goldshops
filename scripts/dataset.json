@@ -1,0 +1,89 @@
+{
+ "registryId": "research.TH.gold",
+ "datasetKey": "goldShops",
+ "datasetName": "CityMETER Gold Shops Thailand",
+ "nameTh": "ร้านทอง",
+ "masterTitle": "CityMETER Gold Shops Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "counting_status": [
+    "source_branch_observation",
+    "contact_location_only"
+   ]
+  }
+ ],
+ "reviewFrom": "counting_status",
+ "segments": [
+  {
+   "key": "brand_branch",
+   "th": "สาขาของแบรนด์ร้านทอง",
+   "short": "สาขาแบรนด์",
+   "en": "Brand branches",
+   "shortEn": "Brand",
+   "when": [
+    {
+     "counting_status": [
+      "source_branch_observation"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "association_member",
+   "th": "ร้านทองสมาชิกสมาคมค้าทองคำ",
+   "short": "สมาชิกสมาคม",
+   "en": "Gold Traders Association members",
+   "shortEn": "Members",
+   "when": [
+    {
+     "counting_status": [
+      "contact_location_only"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other_listing",
+   "th": "รายการอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "official_published_point",
+   "association_published_contact_point"
+  ],
+  "host": [
+   "citymeter_host_representative"
+  ]
+ },
+ "venueLinkOk": [
+  "linked_primary_located_in_evidence",
+  "host_reference_checked"
+ ],
+ "personLabel": "ร้านทอง (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a branch a gold-shop brand's own locator lists, or the contact location of a retail member in the Gold Traders Association directory — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อสาขาที่ตัวค้นหาสาขาของแบรนด์ร้านทองเผยแพร่ และหนึ่งรายการต่อที่ตั้งติดต่อของสมาชิกค้าปลีกในทำเนียบสมาคมค้าทองคำ ที่ระบุจังหวัด",
+ "countRuleEn": "One count per branch a gold-shop brand's own locator lists and one per contact location of a retail member in the Gold Traders Association directory, with a named province.",
+ "limitations": [
+  "Listings are source observations (brand store locators and the Gold Traders Association member directory), not field-verified operating shops.",
+  "An association member's point is the contact location the directory publishes, not a verified shopfront.",
+  "Coverage is what the research collected, not a census of every gold shop in Thailand.",
+  "Host and venue points are reference points, not shop entrances or units.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from shop presence."
+ ]
+}
