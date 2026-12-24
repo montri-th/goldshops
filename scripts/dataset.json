@@ -21,7 +21,9 @@
    ]
   }
  ],
- "reviewFrom": "counting_status",
+ "reviewFrom": [
+  "counting_status"
+ ],
  "segments": [
   {
    "key": "brand_branch",
@@ -61,19 +63,43 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "official_published_point",
    "association_published_contact_point"
   ],
   "host": [
    "citymeter_host_representative"
+  ],
+  "rejected": [
+   "held_coordinate_review"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
- "venueLinkOk": [
-  "linked_primary_located_in_evidence",
-  "host_reference_checked"
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "linked_primary_located_in_evidence",
+    "host_reference_checked"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "host_join_method"
+  }
  ],
+ "logos": {
+  "status": {
+   "ได้ไฟล์จากแบรนด์": "own",
+   "หาไฟล์ไม่พบ": "none",
+   "ยังไม่รวบรวม": "none"
+  },
+  "darkPattern": "(?:แนะนำ|ต้องใช้)พื้นเข้ม"
+ },
  "personLabel": "ร้านทอง (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a branch a gold-shop brand's own locator lists, or the contact location of a retail member in the Gold Traders Association directory — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อสาขาที่ตัวค้นหาสาขาของแบรนด์ร้านทองเผยแพร่ และหนึ่งรายการต่อที่ตั้งติดต่อของสมาชิกค้าปลีกในทำเนียบสมาคมค้าทองคำ ที่ระบุจังหวัด",
