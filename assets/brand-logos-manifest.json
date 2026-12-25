@@ -1,35 +1,36 @@
 {
  "version": "2026-12-25-r1",
  "createdOn": "2026-12-25",
- "count": 40,
- "files": 40,
+ "count": 39,
+ "files": 39,
  "publicationBasis": {
   "kind": "brand_identity_display_at_the_owners_request",
   "scope": "Identify brands on pins, lists and details of this demo.",
   "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
  },
- "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 25 on LDS surface-soft stone #E5E9E6, 5 on white #FFFFFF, 10 on dark #182327.",
- "renditionRule": "r3-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "69d7fe2ae22af5248e6ebbce7d29b807df44362c31c3b80a3d547c66a3bc3837",
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (0 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 24 on LDS surface-soft stone #E5E9E6, 5 on white #FFFFFF, 10 on dark #182327.",
+ "renditionRule": "r5-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "6b8dd5acdd305b8b815ecb69796b1ae03e37a4b2b55abf2809f7b16990121633",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",
-   "sha256": "8d73de3ad8fd70f038bc688ab551ebb5aad099a818e33ea525beb3ffaac2a4db",
-   "bytes": 387244,
-   "symbols": 40
+   "sha256": "0b0f46a2f40e1f2506709769d4a5bcd7d5f73f44c6779dadf4cc597b2ff1dff5",
+   "bytes": 381603,
+   "symbols": 39
   }
  ],
  "coverage": {
   "brandsOnPage": 2061,
   "brandsInRegisterTab": 42,
-  "marksShown": 40,
-  "ownMark": 40,
+  "marksShown": 39,
+  "ownMark": 39,
   "otherPartyMark": 0,
   "byRole": {
-   "brand": 40
+   "brand": 39
   },
   "notShown": {
-   "no_file_in_register": 2
+   "no_file_in_register": 2,
+   "picture_shows_contact": 1
   },
   "brandsWithoutRegisterRow": 2019,
   "registerBrandsWithoutListing": 3,
@@ -795,34 +796,6 @@
    ]
   },
   {
-   "originalSHA256": "acfac1914709a63f91252838d9190d16e6164673ca0e49f06529f25245c93990",
-   "originalBytes": 5387,
-   "originalMime": "image/jpeg",
-   "originalWidth": 90,
-   "originalHeight": 90,
-   "renditionSHA256": "c6e4aee29944a586a59a84294f1435bc088e7e3ff784b423e8d39c64fe0addb3",
-   "renditionBytes": 3968,
-   "renditionMime": "image/webp",
-   "renditionWidth": 90,
-   "renditionHeight": 90,
-   "rendition": "reencoded",
-   "encoding": "lossy-q90",
-   "symbols": [
-    {
-     "id": "logo-acfac1914709a63f-s",
-     "file": "assets/brand-logos.svg",
-     "background": "#E5E9E6",
-     "backgroundBasis": "default"
-    }
-   ],
-   "brands": [
-    {
-     "id": "GOLD-B-b9449ba1847403",
-     "role": "brand"
-    }
-   ]
-  },
-  {
    "originalSHA256": "be0032680dcc41ea24b5aecd2987c1117dac83aa7b74b11355d45bd41dcad83b",
    "originalBytes": 1495112,
    "originalMime": "image/jpeg",
@@ -1169,6 +1142,12 @@
    "id": "GOLD-B-26e01305e052f5",
    "reason": "no_file_in_register",
    "status": "หาไฟล์ไม่พบ"
+  },
+  {
+   "id": "GOLD-B-b9449ba1847403",
+   "reason": "picture_shows_contact",
+   "status": "ได้ไฟล์จากแบรนด์",
+   "sha256": "acfac1914709a63f91252838d9190d16e6164673ca0e49f06529f25245c93990"
   }
  ]
 }

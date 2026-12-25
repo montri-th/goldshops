@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-gold-shops",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/goldshops",
   "liveUrl": "https://montri-th.github.io/goldshops/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/goldshops/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -94,11 +94,66 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 517,
+    "passTheCountRule": 517,
+    "confirmedByTheReviewOfPublicTenantRosters": 117,
+    "onTheVenuesReferencePoint": 24,
+    "venues": 299
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        400,
+        517
+      ],
+      "listedInVenue": [
+        400,
+        517
+      ],
+      "venues": [
+        253,
+        299
+      ],
+      "noPoint": [
+        1594,
+        1588
+      ],
+      "listedNoPoint": [
+        1587,
+        1581
+      ],
+      "marks": [
+        40,
+        39
+      ],
+      "venueMarks": [
+        39,
+        50
+      ],
+      "inHoods": [
+        363,
+        364
+      ]
+    },
+    "ownPointFarFromTheVenue": 5,
+    "marks": {
+      "marginLeftOut": 0,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 1
+    },
+    "byReview": 117
+  },
   "data": {
     "master": {
       "title": "CityMETER Gold Shops Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "69d7fe2ae22af5248e6ebbce7d29b807df44362c31c3b80a3d547c66a3bc3837",
+      "exportSha256": "6b8dd5acdd305b8b815ecb69796b1ae03e37a4b2b55abf2809f7b16990121633",
       "exportedOn": "2026-12-25",
       "rows": 2953
     },
@@ -107,15 +162,15 @@
       "en": "One count per branch a gold-shop brand's own locator lists and one per contact location of a retail member in the Gold Traders Association directory, with a named province."
     },
     "files": {
-      "data/shops.json": "3a6702330ab2ddefefee80abc351bb867a08c678beed38412a257058dcb782d6",
-      "data/neighborhoods.geojson": "ac1cbd49afb9d4d161a2ecb7dd9ec8f3b84ae97bd69420ccd44bc8b7d05f9937",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "be1336fb5a5b4dfbd7cd58cf8a4a5a6a8e6148b299468c25e30dcea1922c53a7",
-      "data/brand-logos.json": "551b14bfd963e909ca6753083579e20da4177edea67e1f652858dfbe6ce7857f",
-      "data/venue-logos.json": "7e52a7b660e473e13ba732e7d680d15534d98fe29677c85f54c535c706dee650",
-      "assets/brand-logos.svg": "8d73de3ad8fd70f038bc688ab551ebb5aad099a818e33ea525beb3ffaac2a4db",
-      "assets/venue-logos.svg": "68ce17856b386d88ef14b86e678b13e2a4f6e5587e9327b973def98abd690d3a",
-      "assets/brand-logos-manifest.json": "a7ff539fa9b2dc2e0a70115c4ed5f1147a0602afc1f2a0b613b9c0dd59a3e720"
+      "data/shops.json": "468b2f6cda486b240c196c6e331609874b3f2889d23cbc035bf98c7d24e180c2",
+      "data/neighborhoods.geojson": "e1ee948a6c52a10ac004161aac2d4a5489d0663c20066bb7ced6b14d2550dc68",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "a6dc5ebd095c5ca94bb65d14f08342a586a8bc279548544abde91fbeca82450b",
+      "data/brand-logos.json": "75f64e096ef832220eff67fbe678437dc1aa79c6c3d78fafbfaf6947ba07a4aa",
+      "data/venue-logos.json": "c8c2c706149ffdf197cd8b76040ccb25d84bb0fc2d18a8fdee094f5f1d05b71f",
+      "assets/brand-logos.svg": "0b0f46a2f40e1f2506709769d4a5bcd7d5f73f44c6779dadf4cc597b2ff1dff5",
+      "assets/venue-logos.svg": "3f6925ca7ffc77bbafc84b321986593561271d39b2089cdf0122c7bc0a4f594c",
+      "assets/brand-logos-manifest.json": "1f098c977b0d02ed4e0a916e071612bd00033bcc45302cc372e1e67e1f78f275"
     },
     "counts": {
       "records": 2953,
@@ -123,18 +178,18 @@
       "waiting": 9,
       "withProvince": 2953,
       "outOfTotals": 0,
-      "placed": 1359,
+      "placed": 1365,
       "placedBy": {
-        "own": 1199,
+        "own": 1194,
         "host": 147,
-        "venue": 13
+        "venue": 24
       },
       "brands": 2061,
       "listedBrands": 2053,
       "provinces": 77,
-      "venues": 253,
+      "venues": 299,
       "neighbourhoods": 160,
-      "inNeighbourhoods": 363,
+      "inNeighbourhoods": 364,
       "segments": {
         "brand_branch": 927,
         "other_listing": 9,
@@ -165,18 +220,20 @@
   "logos": {
     "brands": {
       "onPage": 2061,
-      "withMark": 40,
-      "ownMark": 40,
+      "withMark": 39,
+      "ownMark": 39,
       "markOfAnotherParty": 0,
       "notShown": {
         "no_file_in_register": 2,
+        "picture_shows_contact": 1,
         "no_register_row": 2019
       },
-      "spriteBytes": 387244
+      "marginLeftOut": 0,
+      "spriteBytes": 381603
     },
     "venues": {
-      "withMark": 39,
-      "of": 253
+      "withMark": 50,
+      "of": 299
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },

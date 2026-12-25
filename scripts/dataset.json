@@ -13,6 +13,7 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "counting_status": [
@@ -84,7 +85,8 @@
    "status": "common_retail_venue_link_status",
    "ok": [
     "linked_primary_located_in_evidence",
-    "host_reference_checked"
+    "host_reference_checked",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
@@ -98,7 +100,10 @@
    "หาไฟล์ไม่พบ": "none",
    "ยังไม่รวบรวม": "none"
   },
-  "darkPattern": "(?:แนะนำ|ต้องใช้)พื้นเข้ม"
+  "darkPattern": "(?:แนะนำ|ต้องใช้)พื้นเข้ม",
+  "pictureShowsContact": [
+   "acfac1914709a63f91252838d9190d16e6164673ca0e49f06529f25245c93990"
+  ]
  },
  "personLabel": "ร้านทอง (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a branch a gold-shop brand's own locator lists, or the contact location of a retail member in the Gold Traders Association directory — not a field-verified shopfront",
