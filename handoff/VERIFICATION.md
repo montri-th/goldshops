@@ -1,11 +1,11 @@
-# Verification record — release 0.2.0 (2026-12-25)
+# Verification record — release 0.2.1 (2026-12-25)
 
 ## Automated
 
-- `npm test`: 176 pass, 0 fail (run 2026-12-25 on the generated repository).
+- `npm test`: 181 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub (starter naming citymeter-shell 0.7.8): every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget).
-- Data: the page's default view holds every listing of the export (2,953); 2,944 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `69d7fe2ae22af5248e6ebbce7d29b807df44362c31c3b80a3d547c66a3bc3837`.
-- Brand marks: 40 of 2,061 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
+- Data: the page's default view holds every listing of the export (2,953); 2,944 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `6b8dd5acdd305b8b815ecb69796b1ae03e37a4b2b55abf2809f7b16990121633`.
+- Brand marks: 39 of 2,061 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 15 source links are withheld for that reason.
 
 ## Rendered locally
@@ -18,12 +18,13 @@
 ## Live
 
 - Release 0.1.0 was published on 24 December 2026; the files GitHub Pages served were compared byte for byte with the repository: 107 of 107 the same.
-- The live check of release 0.2.0 is written here after it is published.
+- Release 0.2.0 was published on 25 December 2026; the files GitHub Pages served were compared byte for byte with the repository: all the same.
+- The live check of release 0.2.1 is written here after it is published.
 
 ## Not checked
 
 - Whether each listing is an open shop today (no field visit).
 - Whether each brand's mark is its current one (the research register's file is taken as it is).
 - Browsers other than Chromium.
-- A mall's campus with the real building tiles: the tile host is not reachable where this release was built, so it was drawn with stand-in buildings in three demos of the kind; the first look at the real ones is on the published page.
+- A mall's campus with the real building tiles: the tile host is not reachable where this release was built, so it was drawn with stand-in buildings (Beauty Stores and Car Service for release 0.2.1); the real ones are to be looked at on the published page.
 - The English names of brands and shops (they stay as their sources write them).
