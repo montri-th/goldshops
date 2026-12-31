@@ -1,0 +1,18 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 1,
+ "groups": {
+  "GOLD-B-97d1079b5f464b": {
+   "group": "MTS Gold Group",
+   "th": "เอ็มทีเอส โกลด์ แม่ทองสุก",
+   "basis": "official page",
+   "source": "MTS Gold Jewelry",
+   "url": "https://mtsjewelry.com/about"
+  }
+ }
+}
