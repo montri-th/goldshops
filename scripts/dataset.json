@@ -66,10 +66,13 @@
  "point": {
   "own": [
    "official_published_point",
-   "association_published_contact_point"
+   "association_published_contact_point",
+   "osm_element_matched",
+   "published_point_cited"
   ],
   "host": [
-   "citymeter_host_representative"
+   "citymeter_host_representative",
+   "host_venue_linked"
   ],
   "rejected": [
    "held_coordinate_review"
